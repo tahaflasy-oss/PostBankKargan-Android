@@ -1,0 +1,6 @@
+{
+  "name": "پست بانک کرگان",
+  "description": "اپلیکیشن اختصاصی وب‌سایت پست بانک باجه کرگان با به‌روزرسانی خودکار، مدیریت لینک‌های خارجی و سازگاری با ورود گوگل و Firebase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
